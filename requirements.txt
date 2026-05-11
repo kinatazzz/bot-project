@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+requests
+schedule
+python-dotenv
+langchain
+openai
+transformers
+torch
